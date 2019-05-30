@@ -1,6 +1,6 @@
 Welcome to the iris-isp wiki!
 
-Fibre ISP customer management system.
+Fibre ISP customer management system. This system was used in production for ISP management but I never got the chance to finish many more ideas I still had
 
 ***
 
